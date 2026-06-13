@@ -1,0 +1,8 @@
+[workspace]
+members = [
+        "prover",
+        "jit",
+]
+
+[profile.release]
+debug = true
